@@ -9,6 +9,8 @@
 
 **Track 1 · Agentic Businesses in India · Infer-a-Thon (Superlinked × GeekRoom)**
 
+**▶️ [Demo video (3 min, real run)](https://drive.google.com/file/d/1S9WZ8VroZ2ES6RmvEmhcQjz3JNI_1Lqr/view?usp=sharing)** · **📑 [Pitch deck (PDF)](https://drive.google.com/file/d/1EinK_kxD-XE5_-GXdqCRigXsgIpInhy8/view?usp=sharing)** · **🧪 [Run it in Google Colab](https://colab.research.google.com/github/roshnidbth/pahunch/blob/main/notebooks/Pahunch_Colab.ipynb)**
+
 *Pahunch* (पहुँच) means "arrival". Drivers say *"gaadi pahunch gayi"*. Buyers ask *"maal kab pahunchega?"*. This agent connects those messages to the purchase order, the challan, the truck and the money.
 
 ## The problem
