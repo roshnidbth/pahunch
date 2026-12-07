@@ -9,7 +9,7 @@
 
 **Track 1 · Agentic Businesses in India · Infer-a-Thon (Superlinked × GeekRoom)**
 
-**▶️ [Demo video (3 min, real run)](https://drive.google.com/file/d/1S9WZ8VroZ2ES6RmvEmhcQjz3JNI_1Lqr/view?usp=sharing)** · **📑 [Pitch deck (PDF)](https://drive.google.com/file/d/1EinK_kxD-XE5_-GXdqCRigXsgIpInhy8/view?usp=sharing)** · **🧪 [Run it in Google Colab](https://colab.research.google.com/github/roshnidbth/pahunch/blob/main/notebooks/Pahunch_Colab.ipynb)**
+**🟢 [Live app (Hugging Face Space)](https://huggingface.co/spaces/futurecar/pahunch)** · **▶️ [Demo video (3 min, real run)](https://drive.google.com/file/d/1S9WZ8VroZ2ES6RmvEmhcQjz3JNI_1Lqr/view?usp=sharing)** · **📑 [Pitch deck (PDF)](https://drive.google.com/file/d/1EinK_kxD-XE5_-GXdqCRigXsgIpInhy8/view?usp=sharing)** · **🧪 [Run it in Google Colab](https://colab.research.google.com/github/roshnidbth/pahunch/blob/main/notebooks/Pahunch_Colab.ipynb)**
 
 *Pahunch* (पहुँच) means "arrival". Drivers say *"gaadi pahunch gayi"*. Buyers ask *"maal kab pahunchega?"*. This agent connects those messages to the purchase order, the challan, the truck and the money.
 
@@ -97,6 +97,8 @@ Each run produces the reply and a structured JSON record (`runs/<case>.json`).
 <!-- Paste the table from eval/results.md here after running the notebook. -->
 
 ## Run it
+
+**Live:** [huggingface.co/spaces/futurecar/pahunch](https://huggingface.co/spaces/futurecar/pahunch) runs the open-source SIE server and the app on a free Space. If it has been asleep, the first load takes a few minutes while SIE and the models install.
 
 ### Google Colab (easiest, from any laptop)
 Open `notebooks/Pahunch_Colab.ipynb` in Colab → T4 GPU → add `GEMINI_API_KEY` in Secrets → *Run all*. It starts the open-source SIE server, runs the six cases, measures matching and prints a public link to the app.
