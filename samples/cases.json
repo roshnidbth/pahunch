@@ -1,0 +1,47 @@
+[
+  {
+    "case_id": "1-challan-photo",
+    "title": "Dispatch challan photo (English, image)",
+    "format": "image",
+    "sender": "+91-90000-33301",
+    "file": "challan_DN-1123.jpg",
+    "text": "Sharma Traders ka maal nikal gaya, challan attached"
+  },
+  {
+    "case_id": "2-driver-hindi",
+    "title": "Driver update (Hindi text, messy reference)",
+    "format": "text",
+    "sender": "+91-90000-22201",
+    "text": "भैया, शर्मा जी वाला 10 mm सरिया रायपुर पहुँच गया है। गाड़ी 7788, कल सुबह 10 बजे अनलोडिंग होगी।"
+  },
+  {
+    "case_id": "3-po-pdf",
+    "title": "New purchase order (PDF) from Patel Hardware",
+    "format": "pdf",
+    "sender": "+91-90000-11102",
+    "file": "PO-4502_Patel_Hardware.pdf",
+    "text": ""
+  },
+  {
+    "case_id": "4-transporter-sheet",
+    "title": "Transporter status sheet (CSV export)",
+    "format": "csv",
+    "sender": "+91-90000-22201",
+    "file": "balaji_roadlines_status_07Dec.csv",
+    "text": ""
+  },
+  {
+    "case_id": "5-customer-hinglish",
+    "title": "Customer asks 'kab aayega?' (Hinglish, unclear)",
+    "format": "text",
+    "sender": "+91-90000-11101",
+    "text": "Namaste, mera order kab tak aayega? Site pe kaam ruka hua hai."
+  },
+  {
+    "case_id": "6-unknown-english",
+    "title": "Unknown party asks about a PO (English, no match)",
+    "format": "text",
+    "sender": "+91-90000-44401",
+    "text": "Hi, this is Kumar Steels, Akola. Please share the delivery status of PO 7781."
+  }
+]

@@ -1,0 +1,53 @@
+[
+  {
+    "dn_no": "DN-1123",
+    "po_no": "PO-4471",
+    "dispatch_date": "2026-12-05",
+    "vehicle_no": "MH40AT7788",
+    "lr_no": "LR-88412",
+    "transporter": "Shree Balaji Roadlines",
+    "ewb_no": "341022987765",
+    "ewb_valid_upto": "2026-12-08",
+    "lines": [],
+    "status": "loading (challan awaited)",
+    "eta": "2026-12-08"
+  },
+  {
+    "dn_no": "DN-1119",
+    "po_no": "PO-4466",
+    "dispatch_date": "2026-12-03",
+    "vehicle_no": "TS08UB4521",
+    "lr_no": "LR-88397",
+    "transporter": "Shree Balaji Roadlines",
+    "ewb_no": "341022981120",
+    "ewb_valid_upto": "2026-12-08",
+    "lines": [
+      {
+        "item_code": "MSA-50",
+        "qty": 25,
+        "unit": "MT"
+      }
+    ],
+    "status": "in transit",
+    "eta": "2026-12-04"
+  },
+  {
+    "dn_no": "DN-1121",
+    "po_no": "PO-4512",
+    "dispatch_date": "2026-12-04",
+    "vehicle_no": "MP04GA3312",
+    "lr_no": "LR-88420",
+    "transporter": "Shree Balaji Roadlines",
+    "ewb_no": "341022984410",
+    "ewb_valid_upto": "2026-12-06",
+    "lines": [
+      {
+        "item_code": "TMT-16",
+        "qty": 8,
+        "unit": "MT"
+      }
+    ],
+    "status": "delivered",
+    "eta": "2026-12-06"
+  }
+]

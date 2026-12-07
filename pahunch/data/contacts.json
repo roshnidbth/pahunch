@@ -1,0 +1,5 @@
+[
+  {"phone": "+91-90000-22201", "name": "Ramesh (driver, Shree Balaji Roadlines)", "role": "driver", "language": "hi"},
+  {"phone": "+91-90000-33301", "name": "Dispatch desk, Nagpur plant", "role": "internal", "language": "en"},
+  {"phone": "+91-90000-44401", "name": "Unknown sender", "role": "unknown", "language": "en"}
+]

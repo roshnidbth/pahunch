@@ -1,0 +1,31 @@
+{
+  "_note": "Messy references written differently from the catalogue (not copied from aliases). expected = item_code / customer_id, or NONE when the right answer is 'no match'.",
+  "items": [
+    {"q": "Sariya 10mm wala", "expected": "TMT-10"},
+    {"q": "TMT saria 10 Fe-500D", "expected": "TMT-10"},
+    {"q": "TMT 12 mm Fe 500", "expected": "TMT-12"},
+    {"q": "barah mm ka saria", "expected": "TMT-12"},
+    {"q": "16mm rebar bundle", "expected": "TMT-16"},
+    {"q": "solah mm sariya", "expected": "TMT-16"},
+    {"q": "2\" GI pipe medium", "expected": "GIP-50"},
+    {"q": "50 NB galvanised pipe", "expected": "GIP-50"},
+    {"q": "1 inch galvanised pipe", "expected": "GIP-25"},
+    {"q": "पाइप एक इंच वाला", "expected": "GIP-25"},
+    {"q": "angle 50x50", "expected": "MSA-50"},
+    {"q": "MS angle patti 50 mm", "expected": "MSA-50"},
+    {"q": "binding tar 18 no.", "expected": "BWR-18"},
+    {"q": "बाँधने वाला तार", "expected": "BWR-18"},
+    {"q": "cement 50 kg bag", "expected": "NONE"}
+  ],
+  "customers": [
+    {"q": "Sharma ji Raipur wale", "expected": "C-101"},
+    {"q": "Rakesh Sharma", "expected": "C-101"},
+    {"q": "Vivek bhai Jabalpur", "expected": "C-105"},
+    {"q": "Patel sanitary Indore", "expected": "C-102"},
+    {"q": "Deccan Infra Hyderabad", "expected": "C-103"},
+    {"q": "Manoj Gupta Bhopal", "expected": "C-104"},
+    {"q": "गुप्ता बिल्डर्स भोपाल", "expected": "C-104"},
+    {"q": "Kumar Steels Akola", "expected": "NONE"},
+    {"q": "Agarwal Cement Nagpur", "expected": "NONE"}
+  ]
+}

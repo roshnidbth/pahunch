@@ -1,0 +1,9 @@
+[
+  {"item_code": "TMT-10", "name": "TMT Bar Fe500D 10 mm", "unit": "MT", "rate_inr": 58500, "aliases": ["10 mm sariya", "10mm saria", "10 ka sariya", "rebar 10 mm", "10 mm सरिया", "दस एमएम सरिया"]},
+  {"item_code": "TMT-12", "name": "TMT Bar Fe500D 12 mm", "unit": "MT", "rate_inr": 57800, "aliases": ["12 mm sariya", "12mm saria", "12 ka sariya", "rebar 12 mm", "12 mm सरिया"]},
+  {"item_code": "TMT-16", "name": "TMT Bar Fe500D 16 mm", "unit": "MT", "rate_inr": 57200, "aliases": ["16 mm sariya", "16 ka sariya", "rebar 16 mm", "16 mm सरिया"]},
+  {"item_code": "GIP-50", "name": "GI Pipe 50 NB (2 inch) Medium", "unit": "pcs", "rate_inr": 1450, "aliases": ["2 inch pipe", "do inch GI pipe", "2 inch GI pipe", "दो इंच पाइप"]},
+  {"item_code": "GIP-25", "name": "GI Pipe 25 NB (1 inch) Medium", "unit": "pcs", "rate_inr": 720, "aliases": ["1 inch pipe", "ek inch pipe", "एक इंच पाइप"]},
+  {"item_code": "MSA-50", "name": "MS Angle 50x50x5 mm", "unit": "MT", "rate_inr": 61200, "aliases": ["angle 50", "L angle 50", "50 ka angle", "एंगल 50"]},
+  {"item_code": "BWR-18", "name": "Binding Wire 18 gauge", "unit": "kg", "rate_inr": 78, "aliases": ["bandhai taar", "binding taar", "binding wire", "बंधाई तार"]}
+]

@@ -1,0 +1,12 @@
+[
+  {"po_no": "PO-4471", "customer_id": "C-101", "po_date": "2026-11-28", "promised_date": "2026-12-08", "payment_terms_days": 30, "ld_clause": null,
+   "lines": [{"line": 1, "item_code": "TMT-10", "qty": 20, "unit": "MT", "rate_inr": 58500}, {"line": 2, "item_code": "TMT-12", "qty": 15, "unit": "MT", "rate_inr": 57800}], "status": "ready to dispatch"},
+  {"po_no": "PO-4490", "customer_id": "C-101", "po_date": "2026-12-02", "promised_date": "2026-12-12", "payment_terms_days": 30, "ld_clause": null,
+   "lines": [{"line": 1, "item_code": "GIP-50", "qty": 300, "unit": "pcs", "rate_inr": 1450}, {"line": 2, "item_code": "BWR-18", "qty": 500, "unit": "kg", "rate_inr": 78}], "status": "in production"},
+  {"po_no": "PO-4466", "customer_id": "C-103", "po_date": "2026-11-20", "promised_date": "2026-12-04", "payment_terms_days": 45, "ld_clause": {"rate_pct_per_week": 0.5, "max_pct": 5.0},
+   "lines": [{"line": 1, "item_code": "MSA-50", "qty": 25, "unit": "MT", "rate_inr": 61200}], "status": "in transit"},
+  {"po_no": "PO-4512", "customer_id": "C-104", "po_date": "2026-11-25", "promised_date": "2026-12-06", "payment_terms_days": 30, "ld_clause": null,
+   "lines": [{"line": 1, "item_code": "TMT-16", "qty": 8, "unit": "MT", "rate_inr": 57200}], "status": "delivered"},
+  {"po_no": "PO-4480", "customer_id": "C-105", "po_date": "2026-11-30", "promised_date": "2026-12-10", "payment_terms_days": 30, "ld_clause": null,
+   "lines": [{"line": 1, "item_code": "TMT-10", "qty": 6, "unit": "MT", "rate_inr": 58500}], "status": "in production"}
+]

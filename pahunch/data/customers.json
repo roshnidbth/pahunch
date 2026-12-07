@@ -1,0 +1,71 @@
+[
+  {
+    "customer_id": "C-101",
+    "name": "Sharma Traders",
+    "city": "Raipur",
+    "contact": "Rakesh Sharma",
+    "aliases": [
+      "Sharma ji",
+      "Sharma Traders Raipur",
+      "Rakesh bhai",
+      "शर्मा जी"
+    ],
+    "phone": "+91-90000-11101",
+    "language": "hi",
+    "credit_limit_inr": 2500000
+  },
+  {
+    "customer_id": "C-102",
+    "name": "Patel Hardware & Sanitary",
+    "city": "Indore",
+    "contact": "Nilesh Patel",
+    "aliases": [
+      "Patel ji",
+      "Patel Hardware Indore",
+      "पटेल जी"
+    ],
+    "phone": "+91-90000-11102",
+    "language": "hi-Latn",
+    "credit_limit_inr": 500000
+  },
+  {
+    "customer_id": "C-103",
+    "name": "Deccan Infra Projects Pvt Ltd",
+    "city": "Hyderabad",
+    "contact": "Ananya Rao (Procurement)",
+    "aliases": [
+      "Deccan Infra",
+      "DIPL"
+    ],
+    "phone": "+91-90000-11103",
+    "language": "en",
+    "credit_limit_inr": 2500000
+  },
+  {
+    "customer_id": "C-104",
+    "name": "Gupta Builders",
+    "city": "Bhopal",
+    "contact": "Manoj Gupta",
+    "aliases": [
+      "Gupta ji",
+      "Gupta Builders Bhopal",
+      "गुप्ता जी"
+    ],
+    "phone": "+91-90000-11104",
+    "language": "hi",
+    "credit_limit_inr": 800000
+  },
+  {
+    "customer_id": "C-105",
+    "name": "Sharma Constructions",
+    "city": "Jabalpur",
+    "contact": "Vivek Sharma",
+    "aliases": [
+      "Vivek Sharma",
+      "Sharma Constructions Jabalpur"
+    ],
+    "phone": "+91-90000-11105",
+    "language": "hi",
+    "credit_limit_inr": 600000
+  }
+]

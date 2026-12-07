@@ -1,0 +1,8 @@
+[
+  {"invoice_no": "INV-2231", "customer_id": "C-102", "date": "2026-09-08", "due_date": "2026-10-08", "amount_inr": 380000, "paid": false},
+  {"invoice_no": "INV-2290", "customer_id": "C-102", "date": "2026-11-10", "due_date": "2026-12-10", "amount_inr": 230000, "paid": false},
+  {"invoice_no": "INV-2268", "customer_id": "C-101", "date": "2026-10-30", "due_date": "2026-11-29", "amount_inr": 420000, "paid": true},
+  {"invoice_no": "INV-2301", "customer_id": "C-101", "date": "2026-11-20", "due_date": "2026-12-20", "amount_inr": 310000, "paid": false},
+  {"invoice_no": "INV-2275", "customer_id": "C-103", "date": "2026-11-05", "due_date": "2026-12-20", "amount_inr": 640000, "paid": false},
+  {"invoice_no": "INV-2310", "customer_id": "C-104", "date": "2026-12-06", "due_date": "2027-01-05", "amount_inr": 457600, "paid": false}
+]
