@@ -59,6 +59,7 @@ OVERDUE_DAYS_HOLD = 45
 
 # --- LLM: reading photos and drafting replies ----------------------------------
 GEMINI_MODELS = [m for m in [os.getenv("GEMINI_MODEL")] if m] + [
+    "gemini-3.5-flash-lite",  # gemini-2.5-flash is closed to new API keys
     "gemini-2.5-flash",
     "gemini-flash-latest",
     "gemini-3.5-flash",
