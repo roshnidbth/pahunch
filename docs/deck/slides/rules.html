@@ -1,0 +1,27 @@
+<section id="rules">
+<p class="eyebrow">Decide with rules and history</p>
+<h2>Every decision comes with its reason</h2>
+<div class="row" style="gap:40px;align-items:flex-start;">
+<div class="grow">
+<table>
+<tr><th>Rule</th><th>Checks</th></tr>
+<tr><td>Short shipment</td><td>challan lines vs PO lines → invoice only what left</td></tr>
+<tr><td>Credit</td><td>outstanding + new order vs limit; invoices overdue 45+ days</td></tr>
+<tr><td>On time</td><td>ETA vs promised date</td></tr>
+<tr><td>Late penalty</td><td>PO’s LD clause × weeks late</td></tr>
+<tr><td>E-way bill</td><td>valid-until vs ETA → extend before the truck moves</td></tr>
+<tr><td>Price</td><td>PO total vs list prices</td></tr>
+<tr><td>Ask / no match</td><td>never guess between orders or unknown parties</td></tr>
+</table>
+</div>
+<div class="card" style="width:520px;flex:none;">
+<p class="step">Needs a human click</p>
+<p class="txt">Releasing an invoice</p>
+<p class="txt">Overriding a credit hold</p>
+<p class="txt">Accepting a late-delivery penalty or credit note</p>
+<p class="txt">Any message the guard flags</p>
+<p class="txt" style="margin-top:12px;">Every action is logged and shown in the app.</p>
+</div>
+</div>
+<aside>Rules are plain code, so their reasons are exact numbers, not model opinions.</aside>
+</section>

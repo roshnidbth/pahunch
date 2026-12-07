@@ -1,0 +1,13 @@
+<section id="sie">
+<p class="eyebrow">Superlinked SIE in the code</p>
+<h2>Four multilingual SIE models, five jobs</h2>
+<table>
+<tr><th>SIE call</th><th>Model</th><th>Job in Pahunch</th></tr>
+<tr><td class="code">extract · classify</td><td class="code">knowledgator/gliclass-multilang-mini</td><td>What is this message: challan, PO, driver update, “kab aayega?”, complaint…</td></tr>
+<tr><td class="code">extract · entities</td><td class="code">urchade/gliner_multi-v2.1</td><td>Customer names, people, steel products, cities from Hindi, Hinglish or English text</td></tr>
+<tr><td class="code">encode</td><td class="code">BAAI/bge-m3</td><td>Embeds the customer list, item master and each messy reference</td></tr>
+<tr><td class="code">score · rerank</td><td class="code">BAAI/bge-reranker-v2-m3</td><td>0–1 confidence behind matched / ask / no match</td></tr>
+<tr><td class="code">classify · guard</td><td class="code">knowledgator/gliclass-multilang-mini</td><td>Checks every outgoing message; a promise of discount or waiver is held for a human</td></tr>
+</table>
+<aside>Gemini only reads photos and polishes replies; a rewrite that changes any number is thrown away.</aside>
+</section>

@@ -1,0 +1,15 @@
+<section id="demo">
+<p class="eyebrow">Demo · synthetic data, real behaviour</p>
+<h2>Six cases, four formats, two languages</h2>
+<table>
+<tr><th>Input</th><th>Language</th><th>What Pahunch does</th></tr>
+<tr><td>Challan photo</td><td>English</td><td>12 of 15 MT shipped → ₹18,63,600 invoice held for approval</td></tr>
+<tr><td>Driver WhatsApp</td><td>Hindi</td><td><b>Messy reference</b> “शर्मा जी वाला 10 mm सरिया, गाड़ी 7788” → PO-4471</td></tr>
+<tr><td>Purchase order PDF</td><td>English</td><td><b>Held by a rule</b>: over credit limit, 60 days overdue</td></tr>
+<tr><td>Transporter CSV</td><td>English</td><td>Late truck → ₹7,650 penalty for approval, extend e-way bill</td></tr>
+<tr><td>“kab tak aayega?”</td><td>Hinglish</td><td><b>Asks</b> which of two open orders</td></tr>
+<tr><td>Unknown PO 7781</td><td>English</td><td><b>No match</b>: says so instead of guessing</td></tr>
+</table>
+<p class="small">Replies go out in Hindi, Hinglish or English, matching who they’re for, each with structured JSON.</p>
+<aside>Each case shows the reasons, the SIE calls with confidence, the approval queue and the JSON.</aside>
+</section>

@@ -1,0 +1,21 @@
+<section id="proof">
+<p class="eyebrow">Proof</p>
+<h2>How we know it got it right</h2>
+<div class="row" style="gap:48px;align-items:stretch;">
+<div class="card grow">
+<p class="step">Matching, measured</p>
+<p class="big">92%</p>
+<p class="txt">of 24 messy references matched correctly by SIE, vs 62% for fuzzy string matching. The 2 misses (sizes written as Hindi words) were flagged “ambiguous”, so the agent asks.</p>
+</div>
+<div class="card grow">
+<p class="step">Replies, checked</p>
+<p class="txt">Every reply starts from a fact-filled template. A Gemini rewrite that changes any number is thrown away.</p>
+<p class="txt">The SIE guard and two hard rules hold any promise of a discount, waiver or refund for a human.</p>
+</div>
+<div class="card grow">
+<p class="step">Behaviour, tested</p>
+<p class="txt">All six demo cases run as automated tests with expected outcomes: short by 3 MT, PO-4471, credit hold, ₹7,650 penalty, a question, a no-match.</p>
+</div>
+</div>
+<aside>Measured on Google Colab with the open-source SIE server: items 87% vs 60%, customers 100% vs 67%. Full table in eval/results.md.</aside>
+</section>
