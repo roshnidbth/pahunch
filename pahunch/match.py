@@ -18,6 +18,9 @@ from . import config
 from .sie import SIELayer
 
 
+SIZE_RE = re.compile(r"(\d+)\s*(?:mm\b|millimet|inch|in\b|\"|nb\b|gauge|swg|no\b|x\s*\d)", re.I)
+
+
 def load(name: str):
     return json.loads((config.DATA_DIR / name).read_text(encoding="utf-8"))
 
@@ -105,8 +108,8 @@ class Catalog:
         qv = self.sie.embed([query], is_query=True, note=f"query: {what}")[0]
         order = list(np.argsort(-(vecs @ qv))[:6])
         conf = self.sie.rerank(query, [cards[i] for i in order], note=f"rerank {what}")
-        if what == "item":  # spec check: a size in the query (10 mm, 2 inch) must appear in the item
-            qn = set(re.findall(r"\d+", query))
+        if what == "item":  # spec check: a size in the query (10 mm, 2 inch, 50 NB) must appear in the item
+            qn = set(SIZE_RE.findall(query))
             if qn:
                 conf = [c if qn <= set(re.findall(r"\d+", cards[i])) else c * 0.25 for i, c in zip(order, conf)]
         ranked = sorted(zip(order, conf), key=lambda x: -x[1])

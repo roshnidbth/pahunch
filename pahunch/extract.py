@@ -57,6 +57,7 @@ def _item_lines(text: str) -> list[dict]:
                         if sum(ch.isalpha() for ch in cand) >= 4 and cand.lower() not in HEADER_WORDS:
                             desc = cand
                             break
+            desc = re.sub(r"^\s*\d{1,2}[.)]?\s+(?=[A-Za-z\u0900-\u097F])", "", desc)  # drop a leading serial number
             if desc and not re.search(r"total|valid|e-?way", desc, re.I):
                 found.append({"description": desc, "qty": qty, "unit": unit})
     # de-duplicate
