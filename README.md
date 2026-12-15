@@ -5,7 +5,7 @@
 
 > Superlinked has permission to republish this project as an example.
 
-# 🚚 Pahunch: a PO-to-delivery agent for Indian MSMEs
+#  Pahunch: a PO-to-delivery agent for Indian MSMEs
 
 **Track 1 · Agentic Businesses in India · Infer-a-Thon (Superlinked × GeekRoom)**
 
